@@ -1,0 +1,6 @@
+{
+  "name": "Flow Measure Rotameters",
+  "description": "Industrial rotameters catalogue and quote request platform for accurate flow measurement of liquids, gases, steam, and vapors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
